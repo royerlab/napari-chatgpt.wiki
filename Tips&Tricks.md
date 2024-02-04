@@ -1,0 +1,1 @@
+# Tips and Tricks on how to prompt Omega
