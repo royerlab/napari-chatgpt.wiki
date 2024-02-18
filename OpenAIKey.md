@@ -1,7 +1,7 @@
 # Instructions on how to obtain an OpenAI API Key to use with Omega
 
 
-This guide provides detailed instructions on how to obtain an OpenAI API key, which is necessary for making use of OpenAI's powerful models for Omega.
+This guide provides detailed instructions on how to obtain an OpenAI API key, which is necessary for making use of OpenAI's powerful models in Omega. Once you have an API key, also check [this page](AccessToGPT4) on how to get access to the best model (GPT-4). 
 
 ## Step 1: Create an OpenAI Account
 
@@ -70,8 +70,9 @@ Check this [page](SetOpenAIKey) for detailed instructions.
 ## Best Practices for Managing Your API Key
 
 - **Security:** Treat your API key like a password. Do not share it with others or expose it in public repositories or forums.
-- **Environment Variables:** When developing applications, store your API key in environment variables instead of hardcoding it into your application.
-- **Regenerate Keys:** If you believe your API key has been compromised, regenerate it from the OpenAI API dashboard immediately.
+- **Cost Control:** Set spending limits on your OpenAI account (see [here](https://platform.openai.com/account/limits)).
+- **Regenerate Keys:** If you believe your API key has been compromised, cancel and regenerate it from the OpenAI API dashboard immediately.
+- **Key Storage:** Omega has a built-in 'API Key Vault' that encrypts keys using a password, this is the preferred approach. You can also store the key in an environment variable, but that is not encrypted and could be compromise the key.  
 
 ## Need Help?
 
