@@ -62,7 +62,8 @@ We are talking about 1$ per 100'000 tokens, so roughly 75'000 words. That's a lo
 
 ## Step 4: Configure Omega with Your OpenAI API Key
 
-With your API key generated, the final step is to configure Omega to use this key:
+With your API key generated, the final step is to configure Omega to use this key.
+Check this [page](SetOpenAIKey)
 
 
 
