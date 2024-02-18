@@ -1,6 +1,6 @@
 # How to have access to GPT-4 ?
 
-Once you [get you OpenAI key]() and [set it up](SetOpenAIKey), the next step is to ensure that you have access to the best models (GPT-4 level). Unfortunately, OpenAI requires you to add at least 5$ of API credits to gain access to the best models. See [this forum post](https://community.openai.com/t/hello-how-can-i-access-gpt-4-api/369906) that discusses this. Once you pay 5$ you are past the 'free tier' as described [here](https://platform.openai.com/docs/guides/rate-limits?context=tier-free) -- that unlocks more models:
+Once you [get you OpenAI key](OpenAIKey) and [set it up](SetOpenAIKey), the next step is to ensure that you have access to the best models (GPT-4 level). Unfortunately, OpenAI requires you to add at least 5$ of API credits to gain access to the best models. See [this forum post](https://community.openai.com/t/hello-how-can-i-access-gpt-4-api/369906) that discusses this. Once you pay 5$ you are past the 'free tier' as described [here](https://platform.openai.com/docs/guides/rate-limits?context=tier-free) -- that unlocks more models:
 
 <img width="780" alt="image" src="https://github.com/royerlab/napari-chatgpt/assets/1870994/71946977-7067-44ef-a150-356374840896">
 
