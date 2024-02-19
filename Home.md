@@ -7,5 +7,6 @@ Here are some of the most useful things to know:
 3. [[How to make sure to have access to GPT-4?|AccessToGPT4]]
 4. [[How to set the OpenAI key to use with Omega ? |SetOpenAIKey]]
 5. [[How to prompt Omega? Examples, Tips and Tricks!|Tips&Tricks]]
+6. [[Omega in action -- Video Demos|VideoDemos]]
 
 
