@@ -51,7 +51,7 @@ To install the latest development version (not recommended for end-users):
 
 or:
     
-    # same steps as above and then:
+    # same steps as above (except last two pip install lines) and then:
     pip install git+https://github.com/royerlab/napari-chatgpt.git
 
 ## System-specific tweaks:
