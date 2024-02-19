@@ -26,6 +26,8 @@ Note that you also have the possibility to reset the API key (and the password t
 
 # Setting the 'OPENAI_API_KEY' environment variable:
 
+If you set the API key as an environment variable, Omega will find and use it, never asking to store or retrieve the key from the vault.
+
 To set the OpenAI API key as an environment variable on different operating systems, follow the instructions below for each OS. This will allow you to securely store your API key without hardcoding it into your scripts. Remember to replace `YOUR_API_KEY_HERE` with your actual OpenAI API key.
 
 ### Windows
@@ -95,7 +97,7 @@ The process for Linux is similar to macOS:
    ```
 6. The API key is now set as an environment variable for your user.
 
-After setting the environment variable, you can access it in your programs using the relevant method for your programming language. For example, in Python, you can use `os.getenv('OPENAI_API_KEY')` to access your API key.
+
 
 
 
