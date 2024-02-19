@@ -1,16 +1,20 @@
 ## Installation from within napari:
 
-You can install `napari-chatgpt` directly from within napari in the Plugins>
-Install/Uninstall Plugins menu.
-(Please note that the Omega agent will happily install packages in the
-corresponding environment).
+1. First, install a recent version of napari and check [these instructions](https://napari.org/stable/tutorials/fundamentals/installation) for the different options.
+IMPORTANT NOTE: Make sure you have a recent version of napari! Ideally, the latest one!
 
-IMPORTANT NOTE: Make sure you have a recent version of napari! Ideally, the
-latest one!
+2. Open the Plugins installation/removal dialog in the "Plugins>Install/Uninstall Plugins" menu:
+
+<img width="361" alt="image" src="https://github.com/royerlab/napari-chatgpt/assets/1870994/9c5351ce-e0df-4b27-9c89-bbe2364920d0">
+
+3. Install the `napari-chatgpt` plugin by searching it in the list:
+
+<img width="792" alt="image" src="https://github.com/royerlab/napari-chatgpt/assets/1870994/432f81b5-9293-4e92-9e1f-0fa5e15e4b64">
+
 
 ## Installation in a new conda environment (RECOMMENDED):
 
-Make sure you have an [miniconda](https://docs.conda.io/en/latest/miniconda.html) installation on your system.
+Make sure you have a [miniconda](https://docs.conda.io/en/latest/miniconda.html) installation on your system.
 Ask [ChatGPT](https://chat.openai.com/auth/login) what that is all about if you are unsure ;-)
 
 Create environment:
