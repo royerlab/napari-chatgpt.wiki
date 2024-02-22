@@ -17,6 +17,11 @@ IMPORTANT NOTE: Make sure you have a recent version of napari! Ideally, the late
 Make sure you have a [miniconda](https://docs.conda.io/en/latest/miniconda.html) installation on your system.
 Ask [ChatGPT](https://chat.openai.com/auth/login) what that is all about if you are unsure ;-)
 
+Make sure that your conda installation is up-to-date:
+
+    conda deactivate
+    conda update conda
+
 Create environment:
 
     conda create -y -n napari-chatgpt -c conda-forge python=3.9
