@@ -10,7 +10,8 @@ Here are some of the most useful things to know:
 6. [[How to prompt Omega? Examples, Tips and Tricks!|Tips&Tricks]]
 7. [[Omega in action -- Video Demos|VideoDemos]]
 8. [[How does Omega work? | OmegaDesign]]
-8. [[Tools available to Omega|OmegaTools]]
+9. [[Tools available to Omega|OmegaTools]]
+10. [[Omega's AI-Augmented Code Editor | OmegaCodeEditor]]
 
 
 
