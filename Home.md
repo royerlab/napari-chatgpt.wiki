@@ -11,7 +11,8 @@ Here are some of the most useful things to know:
 7. [[Omega in action -- Video Demos|VideoDemos]]
 8. [[How does Omega work? | OmegaDesign]]
 9. [[Tools available to Omega|OmegaTools]]
-10. [[Omega's AI-Augmented Code Editor | OmegaCodeEditor]]
+10. [[How to use Omega's AI-Augmented Code Editor | OmegaCodeEditor]]
+11. [[How to install Cellpose and StarDist? | SegmentationTool]]
 
 
 
