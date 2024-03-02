@@ -4,7 +4,7 @@
 
 1. Be very explicit and clear, and avoid assumptions.
 2. Ask for ideas, solutions, methods, and strategies before asking to do things (consider using the tutorial mode).
-3. If it does not work the first time, ask again, possibly revising the prompt.
+3. If it doesn't work the first time, please ask again, maybe revising the prompt.
 4. Don't hesitate to call out mistakes and explain how to revise an approach, code, or widget.
 5. Use Omega's [code snippet editor](CodeEditor) to make small fixes to widgets.
 
@@ -35,7 +35,7 @@ Here are example prompts/questions/requests to try:
 - Switch viewer to 3d
 - Create a napari widget for a function that takes two image layers and returns
   a 3D image stack of n images where each 2D image corresponds to a linear
-  blending of the two layer images between 0 and 1.
+  blending of the two images between 0 and 1.
 - Loaded the ‘cell’ sample image. there is one cell in the image on the first
   layer, it is roughly circular and brighter than its surroundings, ca you write
   segmentation code that returns a labels layer for it?
