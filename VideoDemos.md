@@ -1,15 +1,13 @@
 ## Video Demos:
 
 Not everyone will want, or can, get an API key for the latest and best LLM
-models,
-so here are videos showcasing what's possible. You will notice that Omega
-sometimes
-fails on its first attempt, typically because of mistaken parameters for
-functions,
-or other syntax errors. But it also often recovers by having access to the error
-message,
-and reasoning its way to the right piece of code. The videos below were made with ChatGPT 3.5,
-version 4 works much better imagine what will be possible with future even more capable models...
+models, so here are videos showcasing what's possible. You will notice that Omega
+sometimes fails on its first attempt, typically because of mistaken parameters for
+functions, or other syntax errors. But it also often recovers by accessing the error
+message, and reasoning its way to the right piece of code. 
+The videos below were mostly made with GPT-4, and some of the older ones with GPT-3.5.
+
+The latest videos can be found [here](https://vimeo.com/showcase/10983382)
 
 ##
 
