@@ -42,6 +42,11 @@ Install napari-chatgpt in the environment:
 
     python -m pip install napari-chatgpt
 
+You can now start Omega's plugin within napari directly with this:
+
+    napari -w napari-chatgpt
+
+
 ## Installation variations:
 
 To install the latest development version (not recommended for end-users):
