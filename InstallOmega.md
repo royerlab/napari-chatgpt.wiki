@@ -64,6 +64,12 @@ or:
     # same steps as above (except last two pip install lines) and then:
     pip install git+https://github.com/royerlab/napari-chatgpt.git
 
+On ARM Macs you can also do this to be able to run the tests locally:
+
+    pip install tox pytest pytest-cov pytest-qt
+
+
+
 ## System-specific tweaks:
 
 On Ubuntu systems, I recommend setting changing the UI timeout, 
