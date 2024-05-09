@@ -77,3 +77,9 @@ otherwise, whenever Omega is thinking, the UI will freeze, and a popup will bloc
 everything which is very annoying:
 
     gsettings set org.gnome.mutter check-alive-timeout 60000
+
+## Segmentation tools:
+
+To segment images using CellPose or Stardist from within Omega, 
+we recommend that you install these packages. 
+Instructions on how to do so can be found [here | SegmentationTool].
