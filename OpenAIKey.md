@@ -73,7 +73,7 @@ Check this [page](SetOpenAIKey) for detailed instructions.
 - **Security:**  Treat your API key like a password. Do not share it with others or expose it in public repositories or forums.
 - **Cost Control:** Set spending limits on your OpenAI account (see [here](https://platform.openai.com/account/limits)).
 - **Regenerate Keys:** If you believe your API key has been compromised, cancel and regenerate it from the OpenAI API dashboard immediately.
-- **Key Storage:** Omega has a built-in 'API Key Vault' that encrypts keys using a password, this is the preferred approach. You can also store the key in an environment variable, but that is not encrypted and could be compromise the key.  
+- **Key Storage:** Omega has a built-in 'API Key Vault' that encrypts keys using a password, this is the preferred approach. You can also store the key in an environment variable, but that is not encrypted and could compromise the key.  
 
 ## Need Help?
 
