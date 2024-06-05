@@ -69,7 +69,8 @@ Check this [page](SetOpenAIKey) for detailed instructions.
 
 ## Best Practices for Managing Your API Key
 
-- **Security:** Treat your API key like a password. Do not share it with others or expose it in public repositories or forums.
+- **Host Computer Hygiene:** Ensure that the machine you’re installing napari-chagot/Onega on is secure, free of malware and viruses, and otherwise not compromised. Make sure to install antivirus software on windows.
+- **Security:**  Treat your API key like a password. Do not share it with others or expose it in public repositories or forums.
 - **Cost Control:** Set spending limits on your OpenAI account (see [here](https://platform.openai.com/account/limits)).
 - **Regenerate Keys:** If you believe your API key has been compromised, cancel and regenerate it from the OpenAI API dashboard immediately.
 - **Key Storage:** Omega has a built-in 'API Key Vault' that encrypts keys using a password, this is the preferred approach. You can also store the key in an environment variable, but that is not encrypted and could be compromise the key.  
