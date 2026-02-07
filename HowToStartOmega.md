@@ -1,3 +1,4 @@
+# How to Start Omega
 
 Once Omega is installed you should be able to see it in the plugins menu:
 
@@ -5,25 +6,60 @@ Once Omega is installed you should be able to see it in the plugins menu:
 
 Click on it!
 
-At this point, you might be asked to enter the OpenAI API key and secure it, or if you have done so already to unlock the API key using the same password you sued to secure it in the first place:
+At this point, you will be asked to enter API keys for the providers you have configured. If this is your first time, you will enter the API key and a password to secure it. If you have done this before, you will enter the password to unlock the key. See [[Configure API Keys|ConfigureAPIKeys]] for details.
 
-<img width="287" alt="image" src="https://github.com/royerlab/napari-chatgpt/assets/1870994/13ffdc7c-0fe4-4785-8dc5-42eafe7c5549">
+Once you are past the API key dialog(s), the settings widget will appear:
 
-You can find more details on how to [get](OpenAIKey) and [set](SetOpenAIKey) your OpenAI key for use in Omega.
- 
-Once you are past the API key dialog, this widget will appear:
+![Omega Settings Widget](images/omega_settings_widget.png)
 
-<img width="284" alt="image" src="https://github.com/royerlab/napari-chatgpt/assets/1870994/54f6654a-9f35-4379-8261-2788a373b56a">
+## Settings Explained
 
-I think it's best that, initially, you stick to the default values, which work well.
-Best models are at the top of the list. GPT-4 models are the best and work really well, GPT-3.5 models are not as good and Omega will not work well with them. If you encounter problems with a model, just try another one. If you can't find GPT-4 models in the list, check [these instructions](AccessToGPT4) on how to get access to these better models. The level of creativity should be kept to 'normal' for best performance; higher creativity levels also mean more erratic behavior: increasing creativity also decreases 'attention to detail'; the models will make more coding mistakes but might try more original solutions... The best memory is 'hybrid' as it combines perfect recall for recent exchanges with a summary of older exchanges. The 'Coder' personality is a good default, 'Yoda' and 'Mobster' are hilarious. The other settings are self-explanatory, and default values work well. The 'auto-fix' features only make sense if you also choose a GPT-4 model.  Tutorial/didactic mode will force the agent to give you choices and explanations before doing anything.
+### Main model selector
+Choose the main LLM model used for conversation and reasoning. Models from all configured providers (OpenAI, Anthropic, Google Gemini) appear in the dropdown, sorted with the most capable models first. Frontier models (e.g., Claude Opus, GPT-5.2, Gemini 3 Pro) produce the best results. Efficient models (e.g., Claude Haiku, GPT-5 Mini, Gemini Flash) are faster and cheaper but may be less capable for complex tasks.
 
-Once you have chosen your settings you can start Omega:
+### Coding model selector
+Choose the LLM model used for code generation by Omega's tools. This can differ from the main model. For example, you might use a frontier model for reasoning and a fast model for code generation.
 
-<img width="104" alt="image" src="https://user-images.githubusercontent.com/1870994/235811111-9e468785-9562-410a-8e9a-c63cb03fb765.png">
+### Creativity level
+Controls the LLM's temperature (randomness). Lower values produce more deterministic, reliable results:
 
-This will open a browser window for this page: [http://127.0.0.1:9000/](http://127.0.0.1:9000/)
-You can then have a hopefully nice chat with Omega:
+| Level | Temperature | Best for |
+|-------|-------------|----------|
+| normal | 0.0 | Most tasks, code generation, analysis |
+| slightly creative | 0.01 | Slight variation in responses |
+| moderately creative | 0.05 | More diverse approaches |
+| creative | 0.1 | Exploratory tasks, brainstorming |
 
-<img width="631" alt="image" src="https://github.com/royerlab/napari-chatgpt/assets/1870994/a5cf6d4d-deea-4df8-be8a-601d1cc0424c">
+**Recommendation:** Keep at "normal" for best code generation accuracy.
 
+### Personality
+Affects the style of Omega's responses (not the quality):
+
+| Personality | Style |
+|------------|-------|
+| **genius** | Confident, assertive expert |
+| **coder** | Focused, technical, code-oriented |
+| **neutral** | Standard, balanced responses |
+| **prof** | Academic, explanatory, thorough |
+| **mobster** | Entertaining gangster-speak |
+| **yoda** | Wisdom delivered, backwards it is |
+
+### Checkboxes
+
+- **Web search tool** -- When enabled, Omega uses a built-in web search tool to find information. Useful when Omega does not know the answer to a question. (Enabled by default)
+- **Tutorial/Didactic mode** -- When enabled, Omega asks clarifying questions, proposes multiple options, and explains its reasoning before acting. Great for learning.
+- **Save chats as Jupyter notebooks** -- When enabled, conversations and generated code are saved as Jupyter notebooks on your desktop. (Enabled by default)
+- **High console verbosity** -- Enables detailed logging in the console, including LLM prompts and internal state. Useful for debugging.
+
+### Buttons
+
+- **Start Conversing with Omega** -- Launches the chat server and opens a browser window at `http://127.0.0.1:9000/`. You can click this again to restart with new settings.
+- **Show Omega's Code Editor** -- Opens the [[AI-Augmented Code Editor|OmegaCodeEditor]], where all code generated by Omega is saved for later reuse.
+
+## Tips for Getting Started
+
+- **Start with default settings** -- they work well for most tasks.
+- **Choose a frontier model** (top of the list) for best results.
+- **Enable Tutorial mode** if you are new to Omega -- it will guide you through the process.
+- If a model is not working well, try switching to another model or provider.
+- See [[Tips & Tricks|Tips&Tricks]] for example prompts and best practices.

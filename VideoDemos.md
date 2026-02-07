@@ -1,13 +1,16 @@
-## Video Demos:
+> **Note:** These video demos are from the 2023-2024 era when Omega was powered by OpenAI's GPT-3.5 and GPT-4 models. Omega now supports multiple LLM providers (OpenAI, Anthropic, Google Gemini) and current frontier models perform even better than what is shown here. For a reproducibility analysis, see the [Nature Methods publication](https://doi.org/10.1038/s41592-024-02310-w).
+
+---
+
+## Video Demos
 
 Not everyone will want, or can, get an API key for the latest and best LLM
 models, so here are videos showcasing what's possible. You will notice that Omega
 sometimes fails on its first attempt, typically because of mistaken parameters for
 functions, or other syntax errors. But it also often recovers by accessing the error
-message, and reasoning its way to the right piece of code. 
-The videos below were mostly made with GPT-4, and some of the older ones with GPT-3.5.
+message, and reasoning its way to the right piece of code.
 
-The latest videos can be found [here](https://vimeo.com/showcase/10983382)
+The latest videos can be found [here](https://vimeo.com/showcase/10983382).
 
 ##
 
@@ -110,14 +113,14 @@ https://user-images.githubusercontent.com/1870994/235770933-07f5cbe6-2224-4dcd-b
 
 ##
 
-Enough with cells. Aparently The 'memory' of ChatGPT is filled with unescessary
+Enough with cells. Apparently the 'memory' of ChatGPT is filled with unnecessary
 information, it knows the url of Albert Einstein's photo on wikipedia, and
 combined with the 'napari file open' tool it can therefore open that photo in
 napari:
 
 https://user-images.githubusercontent.com/1870994/235770959-406e8173-8416-4100-bcb6-7f0b617ce234.mp4
 
-##  
+##
 
 You can ask for rather incongruous widgets, widgets you would probably never
 write because you just need them once or something. Here I ask for a widget that
@@ -137,7 +140,7 @@ Predictably it uses scikit-image:
 
 https://user-images.githubusercontent.com/1870994/235771000-89dba0db-e710-4f76-b271-e9dcf65239b1.mp4
 
-##  
+##
 
 Then I ask for a 'Canny edge detection widget'. It happily makes the widget and
 offers relevant parameters:
