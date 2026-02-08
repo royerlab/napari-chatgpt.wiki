@@ -13,9 +13,15 @@ Omega has a built-in **API Key Vault** that stores your API keys in an encrypted
 - You only need to remember a short password, not the full API key
 - Each provider's key is stored separately at `~/.omega_api_keys/<Provider>.json`
 
-### First-Time Setup
+### When Are You Prompted?
 
-When you start Omega and no API key is found (neither in the vault nor as an environment variable), you will be prompted to enter your API key and a password to secure it:
+API key dialogs appear when the Omega plugin widget loads in napari (before you click "Start"). Omega prompts for **all three providers in sequence** (OpenAI, then Anthropic, then Gemini). For each provider, what you see depends on whether a key is already stored in the vault.
+
+If the corresponding environment variable is already set (e.g., `OPENAI_API_KEY`), that provider is skipped entirely -- no dialog appears.
+
+### First-Time Setup (No Key in Vault)
+
+When no key exists in the vault for a provider, you will be prompted to enter your API key and a password to secure it:
 
 ![First-time API key dialog](images/api_key_dialog_openai_new.png)
 
@@ -23,23 +29,26 @@ When you start Omega and no API key is found (neither in the vault nor as an env
 2. **Choose a password** to encrypt and protect the key. You will need this password each time you start Omega.
 3. Click **Enter** to save.
 
-This dialog appears separately for each provider (OpenAI, Anthropic, Gemini). If you only have one provider's key, you can skip the others.
+**Important:** In this mode there is no "skip" button. If you only have one provider's key, enter it when that provider's dialog appears and close the other dialogs. Alternatively, set providers you don't use as environment variables with a dummy value, or simply enter a key for only the provider you want -- the other dialogs will appear but you must dismiss them.
 
-### Returning User
+**Tip:** The easiest approach for single-provider users is to set your key as an environment variable (see Method 2 below) -- then no dialog appears at all.
 
-On subsequent launches, you will be prompted to enter your password to unlock the key:
+### Returning User (Key Already in Vault)
+
+On subsequent launches, if a key already exists in the vault for a provider, you will see:
 
 ![Returning user API key dialog](images/api_key_dialog_openai_returning.png)
 
-- **Enter** -- unlock the key with your password
-- **Continue without API key** -- skip this provider (useful if you have multiple providers configured but only want to use one)
-- **Reset API Key and Password** -- clear the stored key and enter a new one
+- **Enter** -- type your password and click to unlock the key
+- **Continue without API key** -- skip this provider for this session (useful if you have multiple providers configured but only want to use one right now)
+- **Reset API Key and Password** -- delete the stored key and enter a new one (switches to the first-time dialog)
 
 ### Multi-Provider Setup
 
-Omega prompts for each configured provider separately. You can:
+Omega prompts for each provider separately, in order: OpenAI, Anthropic, Gemini. You can:
 - Enter keys for all three providers for maximum flexibility
-- Enter a key for just one provider and skip the rest
+- Enter a key for one or two providers and skip the rest on subsequent launches (using "Continue without API key")
+- Each provider has its own independent password -- you can use different passwords for each
 - Add more providers later by resetting and re-entering keys
 
 ---
