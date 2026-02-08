@@ -37,10 +37,9 @@
 - "Open this file in napari: https://uk1s3.embassy.ebi.ac.uk/idr/zarr/v0.4/idr0062A/6001240.zarr"
 - "Create a napari widget for a function that takes two image layers and returns a 3D image stack of n images where each 2D image corresponds to a linear blending of the two images between 0 and 1"
 
-### Web Search & Images
+### Image Search
 - "Open a photo of Albert Einstein in napari"
-- "Can you tell me more about the 'guided Canny edge filter'?"
-- "What is confocal microscopy?"
+- "Find 5 images of cell mitosis and open them"
 
 More widget examples can be found in this [table](https://github.com/royerlab/napari-chatgpt/blob/2908f6fb5aecbe44ff4440f1653cae01d0c28f5e/manuscript/widget_table.pdf).
 

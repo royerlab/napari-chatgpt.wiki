@@ -76,13 +76,25 @@ pip install "napari[all]" napari-chatgpt
 
 ### Windows
 
-```powershell
-# Option A: pip with venv
+#### Option A: pip with venv
+
+Command Prompt:
+```cmd
 python -m venv %USERPROFILE%\omega-env
 %USERPROFILE%\omega-env\Scripts\activate
 pip install "napari[all]" napari-chatgpt
+```
 
-# Option B: conda (recommended if you have Anaconda/Miniconda)
+PowerShell:
+```powershell
+python -m venv $env:USERPROFILE\omega-env
+& $env:USERPROFILE\omega-env\Scripts\Activate.ps1
+pip install "napari[all]" napari-chatgpt
+```
+
+#### Option B: conda (recommended if you have Anaconda/Miniconda)
+
+```
 conda create -y -n omega -c conda-forge python=3.11
 conda activate omega
 pip install "napari[all]" napari-chatgpt

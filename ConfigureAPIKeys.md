@@ -29,7 +29,7 @@ When no key exists in the vault for a provider, you will be prompted to enter yo
 2. **Choose a password** to encrypt and protect the key. You will need this password each time you start Omega.
 3. Click **Enter** to save.
 
-**Important:** In this mode there is no "skip" button. If you only have one provider's key, enter it when that provider's dialog appears and close the other dialogs. Alternatively, set providers you don't use as environment variables with a dummy value, or simply enter a key for only the provider you want -- the other dialogs will appear but you must dismiss them.
+**Important:** In this first-time mode there is no "skip" button. You must enter a key and password for each provider that appears. If you only have one provider's key, enter it when that provider's dialog appears. For providers you don't have, simply close the dialog window (click the X). On the next launch, those providers will show the returning-user dialog where you *can* skip.
 
 **Tip:** The easiest approach for single-provider users is to set your key as an environment variable (see Method 2 below) -- then no dialog appears at all.
 

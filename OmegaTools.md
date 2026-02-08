@@ -1,6 +1,6 @@
 # Tools Available to Omega
 
-Omega is equipped with a comprehensive set of tools that enable it to interact with napari, search the web, execute code, and more. Tools are automatically selected by the LLM based on your request.
+Omega is equipped with a set of tools that enable it to interact with napari, search for images, and more. Tools are automatically selected by the LLM based on your request.
 
 ---
 
@@ -84,23 +84,7 @@ Denoise images using the [Aydin](https://github.com/royerlab/aydin) library. Sup
 
 ---
 
-## Search Tools
-
-These tools give Omega access to external information.
-
-### WebSearchTool
-Search the web using DuckDuckGo to answer questions that Omega doesn't know the answer to.
-
-**Example prompts:**
-- "What is the latest version of scikit-image?"
-- "How do I use the watershed algorithm?"
-
-### WikipediaSearchTool
-Search Wikipedia for information on topics covered by an encyclopedia: historical events, scientific concepts, geography, etc.
-
-**Example prompts:**
-- "Tell me about the Otsu thresholding method"
-- "What is confocal microscopy?"
+## Image Search Tool
 
 ### WebImageSearchTool
 Search the web for images and open them directly in napari.
@@ -111,47 +95,26 @@ Search the web for images and open them directly in napari.
 
 ---
 
-## Utility Tools
+## Built-in Web Search
 
-These tools provide general-purpose capabilities.
-
-### PythonCodeExecutionTool
-Execute short Python snippets for quick computations. Not for napari or image operations (use the napari tools for those).
-
-**Example prompts:**
-- "What is 2^64?"
-- "Calculate the Fibonacci sequence up to 100"
-
-### PipInstallTool
-Install Python packages from PyPI. Used when a required library is not available.
-
-**Example prompts:**
-- "Install scipy"
-- "Install opencv-python and pillow"
-
-### UrlDownloadTool
-Download files from URLs to the local filesystem.
-
-**Example prompts:**
-- "Download this dataset: https://example.com/data.zip"
-
-### PythonFunctionsInfoTool
-Query the signature, parameters, and docstrings of Python functions by their fully qualified name. Helps Omega write correct function calls.
-
-### PackageInfoTool
-Query and search the list of installed Python packages. Useful for checking if a library is available and what version is installed.
-
-### ExceptionCatcherTool
-When a widget or code execution fails, this tool retrieves the exception traceback to help diagnose and fix the issue.
-
-### HumanInputTool
-Allows Omega to ask you for guidance when it is stuck or unsure about the next step.
+Some LLM models support a built-in web search capability. When enabled via the "Web search tool" checkbox in the settings, models that support this feature can search the web natively as part of their reasoning. This is not a separate tool but a model-level feature.
 
 ---
 
-## Built-in Web Search
+## Summary
 
-Some LLM models support a built-in web search capability (separate from the WebSearchTool). When enabled via the "Web search tool" checkbox in the settings, models that support this feature can search the web natively as part of their reasoning.
+| Tool | Always available? |
+|------|-------------------|
+| NapariViewerControlTool | Yes |
+| NapariViewerExecutionTool | Yes |
+| NapariViewerQueryTool | Yes |
+| NapariWidgetMakerTool | Yes |
+| NapariFileOpenTool | Yes |
+| WebImageSearchTool | Yes |
+| CellAndNucleiSegmentationTool | Yes |
+| NapariViewerVisionTool | Only with vision-capable models |
+| ImageDenoisingTool | Not on Apple Silicon |
+| Built-in Web Search | Only with models that support it |
 
 ---
 
@@ -161,4 +124,3 @@ Omega automatically selects the appropriate tool based on your request. You don'
 
 - "Use the segmentation tool to segment the nuclei" (directs to CellAndNucleiSegmentationTool)
 - "Make a widget for..." (directs to NapariWidgetMakerTool)
-- "Search the web for..." (directs to WebSearchTool)

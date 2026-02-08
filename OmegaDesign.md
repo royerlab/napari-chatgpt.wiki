@@ -19,7 +19,7 @@ This page describes how Omega works under the hood. For the scientific publicati
        |
        | tool calls
        v
- ToolSet (18+ tools)
+ ToolSet (10 tools)
        |
        | to_napari_queue / from_napari_queue
        v
