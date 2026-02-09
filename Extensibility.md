@@ -8,7 +8,7 @@ External Python packages can register new tools for Omega using Python entry poi
 
 ### 1. Define your tool class
 
-Your tool must subclass `BaseOmegaTool` from napari-chatgpt:
+Your tool must subclass `BaseOmegaTool` from napari-chatgpt and implement the `run_omega_tool` method:
 
 ```python
 # my_package/tools.py
@@ -16,17 +16,12 @@ from napari_chatgpt.omega_agent.tools.base_omega_tool import BaseOmegaTool
 
 
 class MyCustomTool(BaseOmegaTool):
-    name: str = "MyCustomTool"
-    description: str = (
-        "Describe what this tool does. This description is shown to the LLM "
-        "so it can decide when to use your tool."
-    )
+    """Describe what this tool does. This docstring is shown to the LLM
+    so it can decide when to use your tool."""
 
-    def _run(self, input: str) -> str:
-        """Execute the tool with the given input string."""
+    def run_omega_tool(self, query: str = "") -> str:
+        """Execute the tool with the given query string."""
         # Your tool logic here.
-        # You have access to self.viewer (napari Viewer) and
-        # self.napari_bridge (for thread-safe viewer operations).
         return "Result of the tool execution"
 ```
 
@@ -72,10 +67,13 @@ When your tool is instantiated, it receives keyword arguments from the tool cont
 
 | Key | Type | Description |
 |-----|------|-------------|
-| `viewer` | `napari.Viewer` | The napari viewer instance |
-| `napari_bridge` | `NapariBridge` | Thread-safe bridge for executing code on the Qt thread |
+| `llm` | `LLM` | The LLM instance for code generation |
+| `to_napari_queue` | `Queue` | Queue for sending code to napari's Qt thread |
+| `from_napari_queue` | `Queue` | Queue for receiving results from napari |
+| `notebook` | `JupyterNotebookFile` | Optional notebook for recording code cells |
+| `verbose` | `bool` | Whether verbose logging is enabled |
 
-You can use `self.napari_bridge._execute_in_napari_context(fn)` to safely run code that modifies the viewer from a background thread.
+`BaseOmegaTool.__init__` stores only `notebook` from these kwargs. If your tool needs other context values (e.g., the queues for napari communication), accept them explicitly in your `__init__` and call `super().__init__(**kwargs)`.
 
 ---
 
@@ -88,14 +86,10 @@ from napari_chatgpt.omega_agent.tools.base_omega_tool import BaseOmegaTool
 
 
 class AssistantFunctionSearchTool(BaseOmegaTool):
-    name: str = "AssistantFunctionSearch"
-    description: str = (
-        "Search for image processing functions available in the "
-        "napari-assistant ecosystem by keyword."
-    )
+    """Search for image processing functions available in the
+    napari-assistant ecosystem by keyword."""
 
-    def _run(self, query: str) -> str:
-        # Search napari-assistant functions by keyword
+    def run_omega_tool(self, query: str = "") -> str:
         from napari_assistant import get_functions
         matches = [f for f in get_functions() if query.lower() in f.__doc__.lower()]
         if not matches:
