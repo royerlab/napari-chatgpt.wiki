@@ -54,7 +54,7 @@ On startup, Omega calls `importlib.metadata.entry_points(group="napari_chatgpt.t
 
 1. The class is loaded via `ep.load()`
 2. It is validated as a subclass of `BaseOmegaTool`
-3. It is instantiated with the standard tool context (viewer, napari bridge, etc.)
+3. It is instantiated with the standard tool context (llm, queues, notebook, etc.)
 4. It is appended to the agent's tool list
 
 Classes that are not subclasses of `BaseOmegaTool` are skipped with a warning. Errors during loading are logged but do not prevent other tools from loading.
