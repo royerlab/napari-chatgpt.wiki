@@ -64,7 +64,7 @@ Specialized tool for segmenting cells and nuclei using three algorithms:
 |-----------|-------------|--------------|
 | **Cellpose** | Deep learning-based cell segmentation (cyto, cyto2, cyto3, nuclei models) | `cellpose` (auto-installed on first use) |
 | **StarDist** | Star-convex polygon-based nucleus detection (versatile_fluo, versatile_he models) | `stardist` (auto-installed on first use) |
-| **Classic** | Traditional Otsu thresholding + watershed segmentation | None (built-in) |
+| **Classic** | Threshold-based segmentation (Otsu, Li, Triangle, Yen, Isodata, Mean, Minimum) -- fast, no GPU | None (built-in) |
 
 **Example prompts:**
 - "Segment the nuclei using Cellpose"
