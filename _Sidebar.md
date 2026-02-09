@@ -9,6 +9,8 @@
 - [[Tools|OmegaTools]]
 - [[Code Editor|OmegaCodeEditor]]
 - [[Segmentation|SegmentationTool]]
+- [[Custom Endpoints|CustomEndpoints]]
+- [[Extending Omega|Extensibility]]
 
 **Reference**
 - [[Architecture|OmegaDesign]]

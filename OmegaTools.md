@@ -118,6 +118,14 @@ Some LLM models support a built-in web search capability. When enabled via the "
 
 ---
 
+## External Tools (Plugin Extensibility)
+
+External Python packages can register additional tools for Omega via [entry points](https://packaging.python.org/en/latest/specifications/entry-points/). Any class that subclasses `BaseOmegaTool` and is declared under the `napari_chatgpt.tools` entry point group will be discovered and loaded automatically on startup.
+
+See [[Extending Omega|Extensibility]] for full details and examples.
+
+---
+
 ## How Tool Selection Works
 
 Omega automatically selects the appropriate tool based on your request. You don't need to specify which tool to use -- just describe what you want in natural language. If Omega uses the wrong tool, you can guide it by being more specific in your prompt. For example:

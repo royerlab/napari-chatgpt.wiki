@@ -47,6 +47,71 @@ Google provides Gemini 2.5 Pro, Gemini 2.5 Flash, Gemini 3, and other models.
 
 ---
 
+## GitHub Models (free)
+
+[GitHub Models](https://github.com/marketplace/models) provides free access (with rate limits) to GPT-4o, Llama, Phi, Mistral, and other models via the GitHub Marketplace. No API key purchase required -- just a GitHub account.
+
+1. Go to [GitHub Settings > Developer settings > Personal access tokens](https://github.com/settings/tokens).
+2. Click **"Generate new token"** (classic or fine-grained).
+3. Give it a name (e.g., "Omega") and click **Generate token**.
+4. **Copy the token immediately.**
+5. Set the environment variable:
+   ```bash
+   export GITHUB_TOKEN="ghp_your_token_here"
+   ```
+
+Omega auto-detects `GITHUB_TOKEN` on startup and registers all models available through the [GitHub Models inference endpoint](https://github.com/marketplace/models). No additional configuration is needed.
+
+**Rate limits:** GitHub Models has per-model rate limits (typically 8k input / 4k output tokens, ~10 requests/minute for free users). Suitable for experimentation and light usage.
+
+---
+
+## Custom OpenAI-compatible endpoints
+
+You can connect Omega to **any OpenAI-compatible API** -- Azure OpenAI, local LLM servers (Ollama, vLLM, llama.cpp), or third-party providers.
+
+### Configuration
+
+Add entries to `~/.omega/config.yaml`:
+
+```yaml
+custom_endpoints:
+  - name: "Azure GPT-4"
+    base_url: "https://my-resource.openai.azure.com/openai/deployments/gpt-4/v1"
+    api_key_env: "AZURE_OPENAI_API_KEY"
+
+  - name: "Local Ollama"
+    base_url: "http://localhost:11434/v1"
+    api_key_env: "OLLAMA_API_KEY"
+```
+
+Each entry requires:
+- **`name`** -- A display name for logging purposes
+- **`base_url`** -- The OpenAI-compatible API base URL
+- **`api_key_env`** -- The name of the environment variable holding the API key
+
+Then set the corresponding environment variables:
+```bash
+export AZURE_OPENAI_API_KEY="your_azure_key"
+export OLLAMA_API_KEY="ollama"  # Ollama doesn't need a real key
+```
+
+### How it works
+
+On startup, Omega queries each custom endpoint for its available models via the standard `/v1/models` API. Discovered models appear in the model dropdown alongside built-in providers (OpenAI, Anthropic, Gemini). Custom endpoints never overwrite models already registered by built-in providers.
+
+### Common setups
+
+| Provider | `base_url` | Notes |
+|----------|-----------|-------|
+| Azure OpenAI | `https://{resource}.openai.azure.com/openai/deployments/{model}/v1` | Use Azure API key |
+| Ollama | `http://localhost:11434/v1` | Set any non-empty API key |
+| vLLM | `http://localhost:8000/v1` | Set any non-empty API key |
+| Together AI | `https://api.together.xyz/v1` | Use Together API key |
+| Groq | `https://api.groq.com/openai/v1` | Use Groq API key |
+
+---
+
 ## Cost Considerations
 
 - **Start small:** Most providers allow you to prepay as little as $5-10.
